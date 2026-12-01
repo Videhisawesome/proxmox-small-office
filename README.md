@@ -1,6 +1,6 @@
-# Operating a self-hosted Proxmox server
+# Proxmox for a small office
 
-A portfolio case study in running a mixed home/office lab: DHCP and DNS identity, a shared development VM, host observability, and disaster recovery. The system was designed and operated with AI-assisted implementation. The decisions, failure investigations and verification matter more than the service list.
+A practical guide and engineering case study from a small-office Proxmox deployment: DHCP and DNS identity, a shared development VM, host observability, and disaster recovery. The system was designed and operated with AI-assisted implementation. The decisions, failure investigations and verification matter more than the service list.
 
 | Start here | What the case demonstrates |
 | --- | --- |
@@ -8,6 +8,10 @@ A portfolio case study in running a mixed home/office lab: DHCP and DNS identity
 | [Keeping a shared Linux dev VM usable](docs/dev-vm.md) | Debugged SSH key churn, false remounts, disk pressure, checkout contention and runaway background processes. |
 | [LiveTop and power telemetry](docs/observability.md) | Built low-overhead live views, defined what each metric measures and kept estimates separate from sensor data. |
 | [Storage and recovery](docs/recovery.md) | Verified a file restore by hash and proved an archived container could boot in isolation. |
+
+## Deploying your own setup
+
+Start with the [small-office deployment guide](docs/office/README.md), then use the [pilot acceptance checklist](docs/office/acceptance-tests.md) to verify each layer before onboarding staff.
 
 ## Architecture
 
